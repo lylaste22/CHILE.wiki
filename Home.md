@@ -3,6 +3,7 @@ Welcome to the CHILE wiki!
 
 ### STILTS
 
+
 Comparing a local catalog with an online catalog
 
 ``java -jar stilts.jar cdsskymatch radius=0.6 in=input.cat cdstable=simbad``
