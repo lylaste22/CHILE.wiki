@@ -15,4 +15,8 @@ Comparing two local catalogs
 
 ### Location of data
 
+Sample image data:
+https://www.dropbox.com/sh/el8fd512jeau2v4/AAClHfInTMct2OpZEuHud2-Wa/Images?dl=0
+
+Real image data:
 ``/home/astrouser/LEVQUE/DATA``
